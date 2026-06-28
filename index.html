@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soporte Técnico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <span class="nav-logo mono">MATSON_TECH</span>
+      <nav class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#galeria">Galería</a>
+        <a href="#comentarios">Comentarios</a>
+        <button id="btn-tema" class="mono" aria-label="Cambiar tema" title="Cambiar tema">
+          <i class="ti ti-moon" id="icon-tema"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="badge mono">SOPORTE EN LÍNEA</div>
+      <h1 class="mono">Soporte Técnico &amp;<br>Mantenimiento de Equipos</h1>
+      <p class="hero-sub">Diagnóstico, mantenimiento preventivo y correctivo de computadores. Soluciones técnicas con precisión y experiencia.</p>
+
+      <div class="diag-block">
+        <div class="diag-row">
+          <span class="diag-label mono">CPU — rendimiento del sistema</span>
+          <div class="bar-track"><div class="bar-fill" id="bar1" style="width:0%"></div></div>
+          <span class="bar-val mono" id="val1">0%</span>
+        </div>
+        <div class="diag-row">
+          <span class="diag-label mono">RAM — capacidad de memoria</span>
+          <div class="bar-track"><div class="bar-fill" id="bar2" style="width:0%"></div></div>
+          <span class="bar-val mono" id="val2">0%</span>
+        </div>
+        <div class="diag-row">
+          <span class="diag-label mono">(HDD - SSD) — estado del disco</span>
+          <div class="bar-track"><div class="bar-fill" id="bar3" style="width:0%"></div></div>
+          <span class="bar-val mono" id="val3">0%</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="section" id="sobre">
+      <h2 class="section-title mono">Descripción</h2>
+      <div class="intro-card">
+        <p>El mantenimiento de computadores es una disciplina técnica esencial en el mundo digital actual. Abarca desde la limpieza física de componentes hasta el diagnóstico de fallas de hardware y software.</p>
+        <p>Un mantenimiento <strong>preventivo</strong> regular prolonga la vida útil de los equipos, mejora su rendimiento y evita pérdidas de información costosas. El mantenimiento <strong>correctivo</strong>, por su parte, restaura equipos dañados diagnosticando con precisión el componente fallido.</p>
+        <p>Con años de experiencia en el campo, ofrezco soluciones confiables para usuarios domésticos y empresariales: desde la instalación de sistemas operativos hasta la recuperación de datos críticos.</p>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="section" id="galeria">
+      <h2 class="section-title mono">Servicios ofrecidos</h2>
+      <div class="gallery">
+        <div class="gallery-card">
+          <i class="ti ti-cpu gallery-icon" aria-hidden="true"></i>
+          <span class="gallery-label">Cambio de pasta térmica en procesadores</span>
+        </div>
+        <div class="gallery-card">
+          <i class="ti ti-device-desktop gallery-icon" aria-hidden="true"></i>
+          <span class="gallery-label">Limpieza interna de torres, All in One y Laptops</span>
+        </div>
+        <div class="gallery-card">
+          <i class="ti ti-tool gallery-icon" aria-hidden="true"></i>
+          <span class="gallery-label">Diagnóstico de fallas de hardware</span>
+        </div>
+        <div class="gallery-card">
+          <i class="ti ti-database gallery-icon" aria-hidden="true"></i>
+          <span class="gallery-label">Recuperación de datos y formateo</span>
+        </div>
+        <div class="gallery-card">
+          <i class="ti ti-wifi gallery-icon" aria-hidden="true"></i>
+          <span class="gallery-label">Configuración de redes y conectividad</span>
+        </div>
+        <div class="gallery-card">
+          <i class="ti ti-shield-check gallery-icon" aria-hidden="true"></i>
+          <span class="gallery-label">Eliminación de malware y virus</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMENTARIOS -->
+    <section class="section" id="comentarios">
+      <h2 class="section-title mono">Comentarios</h2>
+
+      <div class="form-card">
+        <div class="field">
+          <label for="inp-nombre">Tu nombre</label>
+          <input type="text" id="inp-nombre" placeholder="Ej: Carlos Pérez" />
+        </div>
+        <div class="field">
+          <label for="inp-comentario">Comentario o pregunta</label>
+          <textarea id="inp-comentario" rows="3" placeholder="¿Tienes alguna pregunta sobre tu equipo?"></textarea>
+        </div>
+        <button id="btn-enviar" class="mono">Enviar comentario</button>
+        <p class="status-msg mono" id="status-msg"></p>
+      </div>
+
+      <div id="lista-comentarios">
+        <p class="empty-msg mono" id="empty-msg">// sin comentarios aún</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span class="mono">MATSON_TECH © 2026 — Soporte Técnico profesional</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
