@@ -1,5 +1,5 @@
 
-const API_URL = 'http://localhost:3000'; 
+const API_URL = 'https://soporte-tecnico-backend.onrender.com'; 
 
 /* ---- ANIMACIÓN DE DIAGNÓSTICO ---- */
 function animateBar(barId, valId, target) {
